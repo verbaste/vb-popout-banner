@@ -1,0 +1,74 @@
+=== VB Popout Banner ===
+Contributors: verbaste
+Tags: banner, popout, popup, marketing
+Requires at least: 6.0
+Tested up to: 7.0
+Requires PHP: 7.4
+Stable tag: 0.1.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Lightweight popout banner plugin for WordPress.
+
+== Description ==
+
+VB Popout Banner adds a simple, lightweight popout banner to your WordPress site.
+
+The plugin is designed to stay small and focused. It allows you to configure a desktop image, mobile image, link, position, display delay and dismissal duration.
+
+Features:
+
+* Enable or disable the banner globally.
+* Separate desktop and mobile banner images.
+* Optional banner link.
+* Same-tab or new-tab link target.
+* Bottom right, bottom left or bottom center position.
+* Display delay in seconds.
+* Close button.
+* Dismissal memory using localStorage.
+* Lightweight frontend CSS and JavaScript.
+* Assets loaded only when the banner can be displayed.
+
+The plugin does not create database tables and does not use external services.
+
+== Installation ==
+
+1. Upload the plugin folder to `/wp-content/plugins/`, or install it through the WordPress Plugins screen.
+2. Activate the plugin through the 'Plugins' screen in WordPress.
+3. Go to Settings > VB Popout Banner.
+4. Configure the banner images, link, position and display behavior.
+5. Enable the banner and save changes.
+
+== Frequently Asked Questions ==
+
+= Does the plugin support separate mobile and desktop images? =
+
+Yes. You can select one image for desktop and another image for mobile.
+
+= Does the plugin track users? =
+
+No. The plugin does not send data to external services and does not include analytics.
+
+= How does the dismissal memory work? =
+
+When a visitor closes the banner, the plugin stores a localStorage value in the browser. The banner can appear again after the configured dismissal duration.
+
+= Does the plugin create database tables? =
+
+No. The plugin stores its settings in a single WordPress option.
+
+= Does the plugin use React or external libraries? =
+
+No. The plugin uses a classic WordPress admin screen, WordPress media library support and lightweight vanilla JavaScript.
+
+== Screenshots ==
+
+== Changelog ==
+
+= 0.1.0 =
+* Initial development version.
+
+== Upgrade Notice ==
+
+= 0.1.0 =
+Initial development version.

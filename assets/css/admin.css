@@ -1,0 +1,41 @@
+/*
+ * Admin settings styles.
+ *
+ * Provides small layout improvements for the VB Popout Banner settings
+ * page and media preview fields.
+ *
+ * @package VB_Popout_Banner
+ * @since   0.1.0
+ */
+
+ .vb-popout-banner-admin .form-table td {
+	vertical-align: top;
+}
+
+.vb-popout-banner-media-field {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	align-items: center;
+	max-width: 42rem;
+}
+
+.vb-popout-banner-media-field input[type="url"] {
+	flex: 1 1 18rem;
+	min-width: 14rem;
+}
+
+.vb-popout-banner-media-preview {
+	flex-basis: 100%;
+	margin-top: 0.5rem;
+}
+
+.vb-popout-banner-media-preview img {
+	display: block;
+	width: auto;
+	max-width: 18rem;
+	height: auto;
+	max-height: 10rem;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}

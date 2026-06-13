@@ -1,0 +1,105 @@
+/*
+ * Frontend popout banner styles.
+ *
+ * Provides lightweight positioning, visibility and responsive image
+ * styles for the frontend popout banner.
+ *
+ * @package VB_Popout_Banner
+ * @since   0.1.0
+ */
+
+ .vb-popout-banner {
+	position: fixed;
+	z-index: 9999;
+	width: min(22rem, calc(100vw - 2rem));
+	opacity: 0;
+	transform: translateY(0.75rem);
+	transition:
+		opacity 180ms ease,
+		transform 180ms ease;
+}
+
+.vb-popout-banner[hidden] {
+	display: none;
+}
+
+.vb-popout-banner.is-visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.vb-popout-banner-position-bottom-right {
+	right: 1rem;
+	bottom: 1rem;
+}
+
+.vb-popout-banner-position-bottom-left {
+	bottom: 1rem;
+	left: 1rem;
+}
+
+.vb-popout-banner-position-bottom-center {
+	bottom: 1rem;
+	left: 50%;
+	transform: translate(-50%, 0.75rem);
+}
+
+.vb-popout-banner-position-bottom-center.is-visible {
+	transform: translate(-50%, 0);
+}
+
+.vb-popout-banner-link,
+.vb-popout-banner-media {
+	display: block;
+	overflow: hidden;
+	border-radius: 0.75rem;
+	box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 20%);
+}
+
+.vb-popout-banner-link:focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: 0.25rem;
+}
+
+.vb-popout-banner-picture,
+.vb-popout-banner-image {
+	display: block;
+}
+
+.vb-popout-banner-image {
+	width: 100%;
+	height: auto;
+}
+
+.vb-popout-banner-close {
+	position: absolute;
+	top: -0.5rem;
+	right: -0.5rem;
+	z-index: 2;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2rem;
+	height: 2rem;
+	padding: 0;
+	border: 0;
+	border-radius: 999px;
+	background: #fff;
+	box-shadow: 0 0.25rem 0.75rem rgb(0 0 0 / 20%);
+	color: #111;
+	font: inherit;
+	font-size: 1.25rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.vb-popout-banner-close:focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: 0.2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vb-popout-banner {
+		transition: none;
+	}
+}
