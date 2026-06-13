@@ -54,12 +54,14 @@ final class VBPopoutBannerAdmin {
 	 * @return void
 	 */
 	public static function register_menu_page(): void {
-		add_options_page(
+		add_menu_page(
 			esc_html__( 'VB Popout Banner', 'vb-popout-banner' ),
 			esc_html__( 'VB Popout Banner', 'vb-popout-banner' ),
 			'manage_options',
 			self::PAGE_SLUG,
-			array( __CLASS__, 'render_page' )
+			array( __CLASS__, 'render_page' ),
+			'dashicons-megaphone',
+			66
 		);
 	}
 
@@ -154,14 +156,26 @@ final class VBPopoutBannerAdmin {
 									id="vb-popout-banner-position"
 									name="<?php echo esc_attr( $option_name ); ?>[position]"
 								>
-									<option value="bottom-right" <?php selected( 'bottom-right', (string) $settings['position'] ); ?>>
-										<?php echo esc_html__( 'Bottom right', 'vb-popout-banner' ); ?>
+									<option value="top-left" <?php selected( 'top-left', (string) $settings['position'] ); ?>>
+										<?php echo esc_html__( 'Top left', 'vb-popout-banner' ); ?>
+									</option>
+									<option value="top-right" <?php selected( 'top-right', (string) $settings['position'] ); ?>>
+										<?php echo esc_html__( 'Top right', 'vb-popout-banner' ); ?>
+									</option>
+									<option value="top-center" <?php selected( 'top-center', (string) $settings['position'] ); ?>>
+										<?php echo esc_html__( 'Top center', 'vb-popout-banner' ); ?>
 									</option>
 									<option value="bottom-left" <?php selected( 'bottom-left', (string) $settings['position'] ); ?>>
 										<?php echo esc_html__( 'Bottom left', 'vb-popout-banner' ); ?>
 									</option>
+									<option value="bottom-right" <?php selected( 'bottom-right', (string) $settings['position'] ); ?>>
+										<?php echo esc_html__( 'Bottom right', 'vb-popout-banner' ); ?>
+									</option>
 									<option value="bottom-center" <?php selected( 'bottom-center', (string) $settings['position'] ); ?>>
 										<?php echo esc_html__( 'Bottom center', 'vb-popout-banner' ); ?>
+									</option>
+									<option value="center" <?php selected( 'center', (string) $settings['position'] ); ?>>
+										<?php echo esc_html__( 'Center large banner', 'vb-popout-banner' ); ?>
 									</option>
 								</select>
 							</td>
@@ -201,14 +215,14 @@ final class VBPopoutBannerAdmin {
 									id="vb-popout-banner-dismiss-days"
 									class="small-text"
 									type="number"
-									min="1"
+									min="0"
 									max="365"
 									step="1"
 									name="<?php echo esc_attr( $option_name ); ?>[dismiss_days]"
 									value="<?php echo esc_attr( (string) $settings['dismiss_days'] ); ?>"
 								/>
 								<p class="description">
-									<?php echo esc_html__( 'Number of days before a closed banner can appear again.', 'vb-popout-banner' ); ?>
+									<?php echo esc_html__( 'Number of days before a closed banner can appear again. Use 0 to show it again in a new browser session.', 'vb-popout-banner' ); ?>
 								</p>
 							</td>
 						</tr>

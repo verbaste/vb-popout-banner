@@ -96,7 +96,7 @@ final class VBPopoutBannerSettings {
 			'link_target'       => '_self',
 			'position'          => 'bottom-right',
 			'delay_seconds'     => 3,
-			'dismiss_days'      => 7,
+			'dismiss_days'      => 0,
 		);
 	}
 
@@ -140,7 +140,7 @@ final class VBPopoutBannerSettings {
 		$settings['position'] = isset( $input['position'] ) ? self::sanitize_position( (string) $input['position'] ) : 'bottom-right';
 
 		$settings['delay_seconds'] = isset( $input['delay_seconds'] ) ? absint( $input['delay_seconds'] ) : 3;
-		$settings['dismiss_days']  = isset( $input['dismiss_days'] ) ? absint( $input['dismiss_days'] ) : 7;
+		$settings['dismiss_days']  = isset( $input['dismiss_days'] ) ? absint( $input['dismiss_days'] ) : 0;
 
 		if ( $settings['delay_seconds'] > 60 ) {
 			$settings['delay_seconds'] = 60;
@@ -176,7 +176,15 @@ final class VBPopoutBannerSettings {
 	 * @return string
 	 */
 	private static function sanitize_position( string $position ): string {
-		$allowed = array( 'bottom-right', 'bottom-left', 'bottom-center' );
+		$allowed = array(
+			'top-left',
+			'top-right',
+			'top-center',
+			'bottom-left',
+			'bottom-right',
+			'bottom-center',
+			'center',
+		);
 
 		if ( in_array( $position, $allowed, true ) ) {
 			return $position;

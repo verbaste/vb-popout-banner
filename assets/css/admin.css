@@ -33,9 +33,9 @@
 .vb-popout-banner-media-preview img {
 	display: block;
 	width: auto;
-	max-width: 18rem;
+	max-width: 32rem;
 	height: auto;
-	max-height: 10rem;
+	max-height: 15rem;
 	border: 1px solid #dcdcde;
 	background: #fff;
 }

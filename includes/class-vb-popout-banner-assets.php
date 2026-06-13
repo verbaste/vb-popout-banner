@@ -62,7 +62,7 @@ final class VBPopoutBannerAssets {
 	 * @return void
 	 */
 	public static function enqueue_admin_assets( string $hook_suffix ): void {
-		$expected_hook = 'settings_page_' . VBPopoutBannerAdmin::get_page_slug();
+		$expected_hook = 'toplevel_page_' . VBPopoutBannerAdmin::get_page_slug();
 
 		if ( $expected_hook !== $hook_suffix ) {
 			return;

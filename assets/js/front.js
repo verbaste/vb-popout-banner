@@ -12,6 +12,7 @@
 	'use strict';
 
 	var storageKey = 'vb_popout_banner_dismissed_until';
+	var sessionStorageKey = 'vb_popout_banner_dismissed_session';
 
 	function getNumber(value, fallback) {
 		var parsed = parseInt(value, 10);
@@ -28,11 +29,23 @@
 
 		try {
 			value = window.localStorage.getItem(storageKey);
-		} catch (error) {
+		} catch {
 			return 0;
 		}
 
 		return getNumber(value, 0);
+	}
+
+	function isDismissedForSession() {
+		var value;
+
+		try {
+			value = window.sessionStorage.getItem(sessionStorageKey);
+		} catch {
+			return false;
+		}
+
+		return '1' === value;
 	}
 
 	function setStoredDismissedUntil(days) {
@@ -40,6 +53,12 @@
 		var millisecondsInDay = 24 * 60 * 60 * 1000;
 
 		if (0 >= days) {
+			try {
+				window.sessionStorage.setItem(sessionStorageKey, '1');
+			} catch {
+				return;
+			}
+
 			return;
 		}
 
@@ -47,13 +66,17 @@
 
 		try {
 			window.localStorage.setItem(storageKey, String(dismissedUntil));
-		} catch (error) {
+		} catch {
 			return;
 		}
 	}
 
 	function shouldDisplayBanner() {
 		var dismissedUntil = getStoredDismissedUntil();
+
+		if (isDismissedForSession()) {
+			return false;
+		}
 
 		if (0 === dismissedUntil) {
 			return true;
@@ -68,7 +91,7 @@
 	}
 
 	function closeBanner(banner) {
-		var dismissDays = getNumber(banner.getAttribute('data-vb-popout-dismiss-days'), 7);
+		var dismissDays = getNumber(banner.getAttribute('data-vb-popout-dismiss-days'), 0);
 
 		setStoredDismissedUntil(dismissDays);
 
