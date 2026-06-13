@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       VB Popout Banner
  * Description:       Lightweight popout banner plugin for WordPress.
- * Version:           0.1.0
+ * Version:           1.0.0
  * Requires at least: 6.0
  * Tested up to:      7.0
  * Requires PHP:      7.4
@@ -18,7 +18,7 @@
 
 defined('ABSPATH') || exit;
 
-define('VB_POPOUT_BANNER_VERSION', '0.1.0');
+define('VB_POPOUT_BANNER_VERSION', '1.0.0');
 define('VB_POPOUT_BANNER_PLUGIN_FILE', __FILE__);
 define('VB_POPOUT_BANNER_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('VB_POPOUT_BANNER_PLUGIN_URL', plugin_dir_url(__FILE__));

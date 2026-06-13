@@ -12,7 +12,7 @@
  * @author   VerBaste <contact@verbaste.com>
  * @license  https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0-or-later
  * @link     https://verbaste.com
- * @since    0.1.0
+ * @since    1.0.0
  */
 
 defined( 'ABSPATH' ) || exit;

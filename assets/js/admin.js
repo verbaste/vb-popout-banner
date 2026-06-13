@@ -5,7 +5,7 @@
  * popout banner images on the plugin settings page.
  *
  * @package VB_Popout_Banner
- * @since   0.1.0
+ * @since   1.0.0
  */
 
 (function () {

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 - Unreleased
+## 1.0.0 - Unreleased
 
 ### Added
 - Initial plugin structure.
@@ -18,5 +18,3 @@
 - Basic admin and frontend styles.
 
 ### Notes
-- Development version.
-- Version will be changed to `1.0.0` before the first public release.
