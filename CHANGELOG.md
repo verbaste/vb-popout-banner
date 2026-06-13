@@ -13,7 +13,7 @@
 - Display delay setting.
 - Dismissal duration setting.
 - Frontend banner rendering.
-- Frontend dismissal behavior using localStorage.
+- Frontend dismissal behavior using sessionStorage and localStorage.
 - Admin media selector using the WordPress media library.
 - Basic admin and frontend styles.
 

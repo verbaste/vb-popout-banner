@@ -18,16 +18,17 @@ The plugin is designed to stay small and focused. It allows you to configure a d
 
 Features:
 
-* Enable or disable the banner globally.
-* Separate desktop and mobile banner images.
-* Optional banner link.
-* Same-tab or new-tab link target.
-* Bottom right, bottom left or bottom center position.
-* Display delay in seconds.
-* Close button.
-* Dismissal memory using localStorage.
-* Lightweight frontend CSS and JavaScript.
-* Assets loaded only when the banner can be displayed.
+* Global enable/disable option
+* Separate desktop and mobile banner images
+* Optional banner link
+* Same-tab or new-tab link target
+* Bottom, top and center banner positions
+* Display delay in seconds
+* Close button
+* Session-based dismissal when duration is set to 0
+* Persistent dismissal for a selected number of days
+* Lightweight frontend CSS and JavaScript
+* Assets loaded only when the banner can be displayed
 
 The plugin does not create database tables and does not use external services.
 

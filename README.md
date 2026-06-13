@@ -8,10 +8,11 @@ Lightweight popout banner plugin for WordPress.
 - Separate desktop and mobile banner images
 - Optional banner link
 - Same-tab or new-tab link target
-- Bottom right, bottom left or bottom center position
+- Bottom, top and center banner positions
 - Display delay in seconds
 - Close button
-- Dismissal memory using `localStorage`
+- Session-based dismissal when duration is set to 0
+- Persistent dismissal for a selected number of days
 - Lightweight frontend CSS and JavaScript
 - Assets loaded only when the banner can be displayed
 
