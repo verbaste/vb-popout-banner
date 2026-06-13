@@ -36,7 +36,7 @@ The plugin does not create database tables and does not use external services.
 
 1. Upload the plugin folder to `/wp-content/plugins/`, or install it through the WordPress Plugins screen.
 2. Activate the plugin through the 'Plugins' screen in WordPress.
-3. Go to Settings > VB Popout Banner.
+3. Go to VB Popout Banner in the WordPress admin menu.
 4. Configure the banner images, link, position and display behavior.
 5. Enable the banner and save changes.
 
@@ -52,7 +52,7 @@ No. The plugin does not send data to external services and does not include anal
 
 = How does the dismissal memory work? =
 
-When a visitor closes the banner, the plugin stores a localStorage value in the browser. The banner can appear again after the configured dismissal duration.
+When a visitor closes the banner, the plugin stores a sessionStorage value for the current browser session when dismissal duration is set to 0, or a localStorage value when a longer dismissal duration is configured.
 
 = Does the plugin create database tables? =
 
@@ -62,14 +62,12 @@ No. The plugin stores its settings in a single WordPress option.
 
 No. The plugin uses a classic WordPress admin screen, WordPress media library support and lightweight vanilla JavaScript.
 
-== Screenshots ==
-
 == Changelog ==
 
 = 1.0.0 =
-* Initial development version.
+* Initial public version.
 
 == Upgrade Notice ==
 
 = 1.0.0 =
-Initial development version.
+Initial public version.
